@@ -1,9 +1,9 @@
 class ContractifyCli < Formula
   desc "CLI interface for Contractify"
   homepage "https://contractify.io"
-  url "https://contractify-builds.fra1.cdn.digitaloceanspaces.com/contractify-cli/76c1e6be4a6998c5f9a50d7264b12de8394a79dd/contractify-cli-macos.tar.gz"
-  version "1.56.0"
-  sha256 "8f930668146d28198b047f07cdcbb9ba074841d287675264e79295fc67bfd873"
+  url "https://contractify-builds.fra1.cdn.digitaloceanspaces.com/contractify-cli/9f5f722761a2c1550d6372fde87ae1c4d21602b3/contractify-cli-macos.tar.gz"
+  version "1.57.0"
+  sha256 "61555841f3fddcdf87b63c02b13301c5bb1bb641e358f3f05caa17e2b738649b"
   license "MIT"
 
   def install
